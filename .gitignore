@@ -1,0 +1,4 @@
+git rm -r --cached __pycache__
+git add .
+git commit -m "Add gitignore"
+git push
