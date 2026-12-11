@@ -35,10 +35,6 @@ pip install fastapi uvicorn pandas numpy scikit-learn joblib
 uvicorn main:app --reload
 ```
 
-Open `index.html` in your browser to use the frontend.
-
-API Documentation: `http://127.0.0.1:8000/docs`
-
 ## Future Scope
 - Improve model performance through hyperparameter tuning.
 - Experiment with additional Machine Learning algorithms.
