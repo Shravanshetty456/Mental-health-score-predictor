@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "http://127.0.0.1:8000";
+  const API_BASE = "https://mental-health-score-predictor-70mi.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
@@ -315,7 +315,7 @@
       if (payload.sleep_hours_per_night > 8) {
         prediction = Math.max(prediction, 6.01);
       }
-      
+
 
       // Keep score within 0 to 10
       prediction = Math.max(0, Math.min(10, prediction));
