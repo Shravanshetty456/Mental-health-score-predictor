@@ -39,6 +39,12 @@ Open `index.html` in your browser to use the frontend.
 
 API Documentation: `http://127.0.0.1:8000/docs`
 
+## Future Scope
+- Improve model performance through hyperparameter tuning.
+- Experiment with additional Machine Learning algorithms.
+- Add interactive data visualizations.
+- Incorporate additional features for better predictions.
+
 ## Author
 **Shravan Shetty**
 
